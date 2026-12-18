@@ -4,27 +4,24 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
+from collections import deque
+
 class Solution:
     def deepestLeavesSum(self, root: TreeNode | None) -> int:
-        max_depth = 0
-        ans = 0
+        q = deque()
+        q.append(root)
 
-        def dfs(node, depth):
-            nonlocal max_depth, ans
+        while q:
+            total = 0
 
-            if not node:
-                return
+            for _ in range(len(q)):
+                node = q.popleft()
+                total += node.val
 
-            if not node.left and not node.right:
-                if depth > max_depth:
-                    max_depth = depth
-                    ans = node.val
-                elif depth == max_depth:
-                    ans += node.val
+                if node.left:
+                    q.append(node.left)
+                
+                if node.right:
+                    q.append(node.right)
 
-            dfs(node.left, depth + 1)
-            dfs(node.right, depth + 1)
-
-        dfs(root, 0)
-
-        return ans
+        return total
