@@ -12,16 +12,16 @@ class Solution:
             if not node:
                 return (0, 0)
 
-            left_sum, left_count = dfs(node.left)
-            right_sum, right_count = dfs(node.right)
+            left_sum, left_num = dfs(node.left)
+            right_sum, right_num = dfs(node.right)
 
-            total_sum = left_sum + right_sum + node.val
-            total_count = left_count + right_count + 1
+            node_sum = left_sum + right_sum + node.val
+            node_num = left_num + right_num + 1
 
-            if node.val == total_sum // total_count:
+            if node.val == node_sum // node_num:
                 self.ans += 1
 
-            return (total_sum, total_count)
+            return (node_sum, node_num)
 
         dfs(root)
 
