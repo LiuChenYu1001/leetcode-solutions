@@ -10,9 +10,6 @@ class Solution:
             for i in range(n - length + 1):
                 j = i + length - 1
 
-                take_left = piles[i] - dp[i + 1][j]
-                take_right = piles[j] - dp[i][j - 1]
-
-                dp[i][j] = max(take_left, take_right)
+                dp[i][j] = max(piles[i] - dp[i + 1][j], piles[j] - dp[i][j - 1])
 
         return dp[0][n - 1] > 0
