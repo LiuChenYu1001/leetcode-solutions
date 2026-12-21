@@ -5,19 +5,19 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def sumEvenGrandparent(self, root: Optional[TreeNode]) -> int:
+    def sumEvenGrandparent(self, root: TreeNode | None) -> int:
+        self.total = 0
+
         def dfs(node, parent, grandparent):
             if not node:
-                return 0
-
-            total = 0
-            
-            total += dfs(node.left, node, parent)
-            total += dfs(node.right, node, parent)
+                return
 
             if grandparent and grandparent.val % 2 == 0:
-                total += node.val
+                self.total += node.val
 
-            return total
+            dfs(node.left, node, parent)
+            dfs(node.right, node, parent)
 
-        return dfs(root, None, None)
+        dfs(root, None, None)
+        
+        return self.total
