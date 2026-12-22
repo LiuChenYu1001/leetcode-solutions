@@ -4,7 +4,7 @@ class Solution:
 
         def dfs(path):
             if len(path) == n:
-                ans.append(path[:])
+                ans.append(path)
                 return
 
             for ch in "abc":
