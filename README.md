@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 | [1405-longest-happy-string](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/1405-longest-happy-string) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
+| [1446-consecutive-characters](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/1446-consecutive-characters) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1839-longest-substring-of-all-vowels-in-order](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 | [1844-replace-all-digits-with-characters](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
