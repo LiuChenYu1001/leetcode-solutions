@@ -1,19 +1,19 @@
+from collections import deque
+
 class Solution:
     def allPathsSourceTarget(self, graph: list[list[int]]) -> list[list[int]]:
-        path = [0]
-        ans = []
+        q = deque([[0]])
         n = len(graph)
+        ans = []
 
-        def dfs(node):
+        while q:
+            path = q.popleft()
+            node = path[-1]
+
             if node == n - 1:
-                ans.append(path[:])
-                return
-
-            for nei in graph[node]:
-                path.append(nei)
-                dfs(nei)
-                path.pop()
-
-        dfs(0)
+                ans.append(path)
+            else:
+                for nei in graph[node]:
+                    q.append(path + [nei])
 
         return ans
