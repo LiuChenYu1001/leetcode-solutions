@@ -1,16 +1,21 @@
 class Solution:
     def getHappyString(self, n: int, k: int) -> str:
         ans = []
+        path = []
 
-        def dfs(path):
+        def backtrack():
             if len(path) == n:
-                ans.append(path)
+                ans.append("".join(path))
                 return
 
             for ch in "abc":
-                if not path or path[-1] != ch:
-                    dfs(path + ch)
+                if path and path[-1] == ch:
+                    continue
 
-        dfs("")
+                path.append(ch)
+                backtrack()
+                path.pop()
 
-        return ans[k - 1] if k <= len(ans) else ""
+        backtrack()
+
+        return ans[k - 1] if len(ans) >= k else ""
