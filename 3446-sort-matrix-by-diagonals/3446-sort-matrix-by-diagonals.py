@@ -1,3 +1,5 @@
+from collections import defaultdict
+
 class Solution:
     def sortMatrix(self, grid: List[List[int]]) -> List[List[int]]:
         m, n = len(grid), len(grid[0])
