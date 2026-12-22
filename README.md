@@ -259,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/0463-island-perimeter) |
 | [0473-matchsticks-to-square](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/0473-matchsticks-to-square) |
+| [0485-max-consecutive-ones](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/0494-target-sum) |
 | [0500-keyboard-row](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/0500-keyboard-row) |
 | [0502-ipo](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/0502-ipo) |
