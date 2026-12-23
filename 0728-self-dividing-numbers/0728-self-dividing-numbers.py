@@ -1,9 +1,15 @@
 class Solution:
     def selfDividingNumbers(self, left: int, right: int) -> list[int]:
         def can_divide(num):
-            for ch in str(num):
-                if int(ch) == 0 or num % int(ch) != 0:
+            x = num
+
+            while x:
+                digit = x % 10
+
+                if digit == 0 or num % digit != 0:
                     return False
+
+                x //= 10
 
             return True
 
