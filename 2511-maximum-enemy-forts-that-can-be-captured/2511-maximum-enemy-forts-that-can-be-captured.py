@@ -1,13 +1,15 @@
 class Solution:
     def captureForts(self, forts: list[int]) -> int:
-        left = -1
-        ans = 0
+        prev = count = ans = 0
 
-        for right in range(len(forts)):
-            if forts[right] != 0:
-                if left != -1 and forts[left] != forts[right]:
-                    ans = max(ans, right - left - 1)
+        for num in forts:
+            if num == 0:
+                count += 1
+            else:
+                if prev * num == -1:
+                    ans = max(ans, count)
 
-                left = right
+                prev = num
+                count = 0
 
         return ans
