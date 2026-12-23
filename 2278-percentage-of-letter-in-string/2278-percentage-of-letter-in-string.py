@@ -3,4 +3,4 @@ class Solution:
         count = s.count(letter)
         n = len(s)
 
-        return int((count / n) * 100)
+        return count * 100 // n
