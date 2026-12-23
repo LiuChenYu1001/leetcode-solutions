@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2396-strictly-palindromic-number](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
+| [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## String
 |  |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2392-build-a-matrix-with-conditions](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2392-build-a-matrix-with-conditions) |
 | [2402-meeting-rooms-iii](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2402-meeting-rooms-iii) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2433-find-the-original-array-of-prefix-xor) |
+| [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2707-extra-characters-in-a-string](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2707-extra-characters-in-a-string) |
 | [2709-greatest-common-divisor-traversal](https://github.com/LiuChenYu1001/leetcode-solutions/tree/master/2709-greatest-common-divisor-traversal) |
