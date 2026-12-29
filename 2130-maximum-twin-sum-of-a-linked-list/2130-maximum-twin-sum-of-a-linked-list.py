@@ -4,7 +4,7 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def pairSum(self, head: Optional[ListNode]) -> int:
+    def pairSum(self, head: ListNode | None) -> int:
         dummy = ListNode(next = head)
         slow = dummy
         fast = head
