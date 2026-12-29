@@ -1,8 +1,8 @@
 class Solution:
     def appealSum(self, s: str) -> int:
         last = {}
-        n = len(s)
         ans = 0
+        n = len(s)
 
         for i, ch in enumerate(s):
             prev = last.get(ch, -1)
